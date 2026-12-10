@@ -152,19 +152,7 @@ This project provides practical exposure to:
 - Kubernetes and OpenShift deployment.
 - CI/CD automation using GitHub Actions and Tekton.
 
-## Acknowledgements
 
-This project is based on the IBM DevOps and Software Engineering Capstone learning exercise.
-
-Original project repository:  
-https://github.com/christian-schw/devops-capstone-project
-
-IBM Developer Skills Network:  
-https://github.com/ibm-developer-skills-network/aolwx-devops-capstone-template
-
-The original project and its contributors are acknowledged for the foundational material.
-
-## Maintainer
 
 Sanvi Ingle
 
